@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_basic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_basic.rng" type="application/xml"
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+   <teiHeader>
+      <fileDesc>
+         <titleStmt>
+            <title>Gallery Reviews</title>
+<author>Charles E. Pascoe</author>
+          <respStmt><resp>Collected, transcribed, and annotated</resp>
+          <name>Lou Burnard</name></respStmt>
+         </titleStmt>
+         <publicationStmt>
+            <p>Circulated on the Pascoe Portal</p>
+         </publicationStmt>
+         <sourceDesc>
+          <p>Transcribed from <listBibl>
+            <bibl n="1875"><title level="m">The London Royal Academy Exhibition. II</title>
+             The Art Journal (1875-1887), New Series, Vol. 1 (1875), pp. 185-188
+             <ref>https://www.jstor.org/stable/20568943</ref> 
+            </bibl>
+            <bibl n="1876"><title level="m">The London Royal Academy Exhibition. II</title>
+           The Art Journal (1875-1887), New Series, Vol. 2 (1876), pp. 249-251
+             <ref>https://www.jstor.org/stable/20568943</ref> 
+          </bibl><bibl n="1878"><title level="m">The Exhibition of the Royal Academy</title> 
+           The Art Journal (1875-1887), New Series, Vol. 4 (1878), pp. 217-220
+           <ref>https://www.jstor.org/stable/20569243</ref>
+          </bibl>
+            <bibl n="1878"><title level="m">The Royal Academy, II.</title> 
+             The Art Journal (1875-1887), New Series, Vol. 5 (1879), pp. 251-253
+             <ref>https://www.jstor.org/stable/20569397</ref>
+            </bibl></listBibl></p>
+          <p>Wikipedia pages: <ref target="https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1876">1876</ref>;
+           <ref target="https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1878">1878</ref>;
+           <ref target="https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1879">1879</ref>.
+          </p>
+          <p>Chronicle pages: <ref target="https:https://chronicle250.com/1876">1876</ref>;
+           <ref target="https:https://chronicle250.com/1878">1878</ref>;
+           <ref target="https:https://chronicle250.com/1879">1879</ref>;
+             </p>
+         </sourceDesc>
+      </fileDesc>
+   </teiHeader>
+   <text>
+    <front><div type='intro'><head>Prefatory note</head>
+      <p><title ref="https://en.wikipedia.org/wiki/The_Art_Journal">The Art Journal</title>, founded in 1839 and  edited by Samuel Carter Hall until 1880, was originally an English Art Magazine, puplished by Virtue &amp; Co in London. In 1875, American publishers D. Appleton and Co. began their own version of it, under the same title as an American edition, combining some original content with material taken from the London journal. The title was taken over by Patterson and Neilson around 1881, and ceased publication in 1887. Pascoe's contributions do not, so far as I am aware, appear in the British edition.</p>
+    
+    </div></front>
+      <body>
+         <p>Some text here.</p>
+      </body>
+   </text>
+</TEI>
