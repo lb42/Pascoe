@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<div n='1876'><head>
-THE LONDON ROYAL ACADEMY EXHIBITION.</head>
- <!-- cf https://en.wikipedia.org/wiki/Royal_Academy_Exhibition_of_1876 -->
+<div n='1876' xmlns="http://www.tei-c.org/ns/1.0">
+<pb n="249"/><head>
+THE LONDON ROYAL ACADEMY EXHIBITION. II.</head>
  <p>
 FOR scholarly culture, high imaginative power, and 
 entire freedom from all conventionalism in the 
@@ -21,6 +21,7 @@ were pillaged by an army of Pelasgians. As the celebration of
 Apollo's festival was near, both peoples, who religiously observed
 it laid aside all hostilities, and, according to custom, cut down 
 laurel-boughs from Mount Helicon and walked in procession in
+<pb n="250"/>
 honour of the divinity. The day that this solemnity was observed,
 Polemates, the general of the Boeotians, saw a youth in a dream
 who presented him with a complete set of armour and commanded
@@ -175,6 +176,7 @@ many other figures in the several groups introduced into the scene
 but not one, we think, to spare. A flood of cheerful light and
 colour bursts through the lofty mullioned staircase-window, which
 displays, in painted glass, the coats-of-arms of the baron and his
+<pb n="251"/>
 ancestors, who, judging from the <hi>fleurs-de-lis</hi> and lions rampant
 in the quarterings, must have been of more than of high degree.
 We get a glimpse of the dainty viands spread on the table, at the

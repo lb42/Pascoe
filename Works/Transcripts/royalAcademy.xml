@@ -2,7 +2,7 @@
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_basic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_basic.rng" type="application/xml"
 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
    <teiHeader>
       <fileDesc>
          <titleStmt>
@@ -16,10 +16,14 @@
          </publicationStmt>
          <sourceDesc>
           <p>Transcribed from <listBibl>
-            <bibl n="1875"><title level="m">The London Royal Academy Exhibition. II</title>
+            <bibl n="1875"><title level="m">The London Royal Academy Exhibition. I</title>
              The Art Journal (1875-1887), New Series, Vol. 1 (1875), pp. 185-188
              <ref>https://www.jstor.org/stable/20568943</ref> 
             </bibl>
+          <bibl n="1875"><title level="m">The Paintings in tbe Royal Academy : second paper</title>
+          The Art Journal (1875-1887), New Series, Vol. 1 (1875), pp. 219-221
+          <ref>https://www.jstor.org/stable/20568728</ref> 
+          </bibl>
             <bibl n="1876"><title level="m">The London Royal Academy Exhibition. II</title>
            The Art Journal (1875-1887), New Series, Vol. 2 (1876), pp. 249-251
              <ref>https://www.jstor.org/stable/20568943</ref> 
@@ -44,11 +48,19 @@
    </teiHeader>
    <text>
     <front><div type='intro'><head>Prefatory note</head>
-      <p><title ref="https://en.wikipedia.org/wiki/The_Art_Journal">The Art Journal</title>, founded in 1839 and  edited by Samuel Carter Hall until 1880, was originally an English Art Magazine, puplished by Virtue &amp; Co in London. In 1875, American publishers D. Appleton and Co. began their own version of it, under the same title as an American edition, combining some original content with material taken from the London journal. The title was taken over by Patterson and Neilson around 1881, and ceased publication in 1887. Pascoe's contributions do not, so far as I am aware, appear in the British edition.</p>
+      <p><title ref="https://en.wikipedia.org/wiki/The_Art_Journal">The Art Journal</title>, founded in 1839 and  edited by Samuel Carter Hall until 1880, was originally an English Art Magazine, published by Virtue &amp; Co in London. In 1875, American publishers D. Appleton and Co. began publishing their own American edition with the same title, combining some original content with material taken from the London version. The title was taken over by Patterson and Neilson around 1881, and ceased publication in 1887. Pascoe's contributions do not, so far as I am aware, appear in the British edition.</p>
     
     </div></front>
       <body>
-         <p>Some text here.</p>
-      </body>
+<xi:include href="1875_royalAcademy-1.xml"/> 
+<xi:include href="1875_royalAcademy-2.xml"/>
+ <!-- 1876 part  1-->
+      <xi:include href="1876_royalAcademy.xml"/> 
+<!-- 1877 -->
+      <xi:include href="1878_royalAcademy.xml"/>
+<!-- 1879-1 -->
+      <xi:include href="1879_royalAcademy.xml"/> 
+      
+</body>
    </text>
 </TEI>
