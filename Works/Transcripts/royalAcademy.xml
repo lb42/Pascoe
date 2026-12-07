@@ -20,17 +20,32 @@
              The Art Journal (1875-1887), New Series, Vol. 1 (1875), pp. 185-188
              <ref>https://www.jstor.org/stable/20568943</ref> 
             </bibl>
-          <bibl n="1875"><title level="m">The Paintings in tbe Royal Academy : second paper</title>
+          <bibl n="1875"><title level="m">The Paintings in the Royal Academy : second paper</title>
           The Art Journal (1875-1887), New Series, Vol. 1 (1875), pp. 219-221
           <ref>https://www.jstor.org/stable/20568728</ref> 
           </bibl>
+            <bibl n="1876"><title level="m">The London Royal Academy Exhibition. I</title>
+             The Art Journal (1875-1887), New Series, Vol. 2 (1876), pp. 220-222
+             <ref>https://www.jstor.org/stable/20568929</ref>
+            </bibl>
             <bibl n="1876"><title level="m">The London Royal Academy Exhibition. II</title>
            The Art Journal (1875-1887), New Series, Vol. 2 (1876), pp. 249-251
              <ref>https://www.jstor.org/stable/20568943</ref> 
-          </bibl><bibl n="1878"><title level="m">The Exhibition of the Royal Academy</title> 
+            </bibl>
+             <bibl n="1877"><title level="m">Art in London. </title>
+              The Art Journal (1875-1887), New Series, Vol. 3 (1877), pp. 93-95; 156-157; 252-253
+              <ref>https://www.jstor.org/stable/20569038</ref> ; 
+              <ref>https://www.jstor.org/stable/20569062</ref> ; <ref>https://www.jstor.org/stable/20569103</ref> 
+          </bibl>
+             
+             <bibl n="1878"><title level="m">The Exhibition of the Royal Academy</title> 
            The Art Journal (1875-1887), New Series, Vol. 4 (1878), pp. 217-220
            <ref>https://www.jstor.org/stable/20569243</ref>
           </bibl>
+            <bibl n="1878"><title level="m">The Royal Academy, I.</title> 
+             The Art Journal (1875-1887), New Series, Vol. 5 (1879), pp. 219-222
+             <ref>https://www.jstor.org/stable/20569386</ref>
+            </bibl>
             <bibl n="1878"><title level="m">The Royal Academy, II.</title> 
              The Art Journal (1875-1887), New Series, Vol. 5 (1879), pp. 251-253
              <ref>https://www.jstor.org/stable/20569397</ref>
@@ -53,12 +68,14 @@
     </div></front>
       <body>
 <xi:include href="1875_royalAcademy-1.xml"/> 
-<xi:include href="1875_royalAcademy-2.xml"/>
- <!-- 1876 part  1-->
-      <xi:include href="1876_royalAcademy.xml"/> 
+<xi:include href="1875_royalAcademy-2.xml"/>     
+       <xi:include href="1876_royalAcademy-1.xml"/> 
+      <xi:include href="1876_royalAcademy-2.xml"/> 
 <!-- 1877 -->
+       <xi:include href="1877_artInLondon.xml"/> 
       <xi:include href="1878_royalAcademy.xml"/>
 <!-- 1879-1 -->
+       <xi:include href="1879_royalAcademy-1.xml"/> 
       <xi:include href="1879_royalAcademy.xml"/> 
       
 </body>
