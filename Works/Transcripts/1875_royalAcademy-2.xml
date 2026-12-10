@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<div>
+<div xmlns="http://www.tei-c.org/ns/1.0" n='1875'>
  <pb n="219"/>
  <head>The Paintings in the Royal Academy. Second Paper.</head>
  <p>THE impressions received from a rapid inspection of over a thousand paintings are to be
@@ -23,7 +23,7 @@
    River’</title> may be viewed in these present days by the way wanderer who cares for the luxury
   of a summer-day’s meandering in the meadows which skirt the Thames by Richmond. A painting of some
   importance in the first gallery, and which we were compelled to pass over in our last paper is,
-   <name type="supplied">W. F. Yeames</name><title>‘Pour les Pauvres,’</title> by W. F. Yeames,
+  <title resp='W. F. Yeames'>‘Pour les Pauvres,’</title> by W. F. Yeames,
   N.R.A. In this we are introduced to a party of comely Sisters of Charity, who drag through the
   snow a rude sleigh, to collect from the affluent alms in kind, The story is carefully told, and
   can hardly fail to have an awakening influence in the direction of charity; but the artist's power
@@ -103,8 +103,8 @@
   from the more laborious and sterner duties of criticism, it becomes us to speak here for a moment
   upon the valuable contributions furnished to the exhibition this year by lady artists. Conspicuous
   among these, if we exclude Miss Thompson's <title>‘Twenty-eighth Regiment at Quatre-
-   Bras,’</title> to which we have already referred, is <name type="supplied">Mrs. E. M.
-   Ward</name><title>‘The Poet's First Love’</title> by Mrs. E. M. Ward, wife of the Academician.
+   Bras,’</title> to which we have already referred, is <title resp='Mrs. E. M.
+    Ward'>‘The Poet's First Love’</title> by Mrs. E. M. Ward, wife of the Academician.
   This is an episode in child-life, painted with considerable artistic finish and care, and
   betokening many evidences of skill in the department of landscape-painting. The scene is one in
   the life of Hogg (the Ettrick Shepherd), who, it would appear, like other and more illustrous men
@@ -116,8 +116,7 @@
   dinner I laid my head down on her lap, covered her bare feet with my plaid, and pretended to fall
   asleep. One day I heard her say to herself, " Poor little laddie, he’s joost tired to death,’ and
   then I wept.” The story is worth re- peating for sake of the picture, which, as we have said, is
-  an attractive one, alike to the Art-connoisseur as to the ordinary spectator in the gallery. <name
-   type="supplied">L. Starr</name><title>‘Hardly earned,’</title> by another lady, a very rising
+  an attractive one, alike to the Art-connoisseur as to the ordinary spectator in the gallery. <title resp='L. Starr'>‘Hardly earned,’</title> by another lady, a very rising
   young artist, Miss L. Starr, is a very pathetic and able study of a poor music-teacher, who,
   returning to her poor room worn out with fatigue, has fallen asleep. Here we have an old story
   repeated, and it is gratifying to find a lady engaged in telling it on behalf of the unfortunate
@@ -131,8 +130,8 @@
   foliage of Devonshire lanes ; fields laden with the brilliantly-golden corn of sunny August, and
   meadows rich in emerald green hues of early April; tempest-torn rocks, sublime in their very
   barrenness (as in <name>Vical Cole</name>'s wonderful painting of <title>‘Loch Scavaig, Isle of
-   Skye,’</title> or <rs>Brett</rs>
-  <title>‘ Spires and Steeples of the Channel Islands washed by the Turquoise-tinted Sea,’</title>
+   Skye,’</title> or 
+  <title resp='Brett'>‘ Spires and Steeples of the Channel Islands washed by the Turquoise-tinted Sea,’</title>
   as in Mr. Brett’s brilliant painting of that name) ; all these physical differences, and such-like
   climatic variations common to the British Isles, depicted with a marvellous degree of vividness
   and force, and painted in many instances with almost photographic truth, are presented to our view
@@ -146,9 +145,9 @@
   tendency of modern times is towards utilitarianism. The natural beauties of countries are being
   swept away in the demand for modern improvements. Soon we shall have little left to us of those
   rare and beautiful spots in Old England,-such as we have all delighted to look upon in pictures
-  like <rs/><title>‘The English Merry-Making in the Olden Time,’</title> or, to quote from the
+  like <title resp='none'>‘The English Merry-Making in the Olden Time,’</title> or, to quote from the
   catalogue of the present exhibition, and a subject familiar to many readers of this paper, as we
-  may study in the unexceptionally lovely slopes of <rs/><title>‘Richmond Hill.’</title> If life be
+  may study in the unexceptionally lovely slopes of <title resp='none'>‘Richmond Hill.’</title> If life be
   short and Art long, it were surely better that she should expend herself in illustrating the
   beauties of Nature, than that Life should be spent in studying the mere conceptions of man’s vain
   creation. It is therefore with something more than a feeling of gratitude that we have noticed in
@@ -174,7 +173,7 @@
   Water-Colour Gallery back to the gallery we have just left, to drag from its hiding-place a
   painting of rare merit. Rather commonplace is the subject, and not perhaps attractive to many; but
   treated with such consummate ability and skill as to deserve at least brief mention in this paper.
-   <rs>J. Robie</rs><title>‘Flowers, Fruits, and Vases,’</title> by J. Robie, in Gallery X., is a
+   <title resp='J. Robie'>‘Flowers, Fruits, and Vases,’</title> by J. Robie, in Gallery X., is a
   study of raspberries, roses, and Wedgwood-ware. The raspberries are so cool-looking and luscious
   as to seem to have been just plucked from the garden and spread upon the table for immediate
   eating; the roses so dew-covered, sweet-scented, and lovely, as to suggest the belief that the
@@ -192,7 +191,7 @@
   subtile means of making imagination reality, for we unmistakably catch the smell of raspberries as
   we pause before his painting. As a careful and exact study of fruit and flowers, this picture is
   not to be matched in the Academy. From fruit and flowers it seems but a step to orange-blossoms
-  and satin, and would that we could treat <rs>F. D. Hardy</rs><title>‘The Wedding-Dress’</title>
+  and satin, and would that we could treat <title resp='F. D. Hardy'>‘The Wedding-Dress’</title>
   (F. D. Hardy) with all that cheerful respect it deserves. But orange-blossom and satin are not
   always typical of unalloyed happiness and pleasure, as we may learn from the following pathetic
   lines of Hood: <quote>
@@ -218,12 +217,12 @@
   brothers are coming down the chapel-steps to administer the sacrament of extreme unction.</p>
  <p> In drawing these remarks to a close, we must be content with merely briefly mentioning the
   works of leading interest for us in the Sculpture Gallery. Foremost among these are <name>Marshall
-   Wood</name>'s “Her Majesty the Queen’ in marble, executed for the Parliament- house of Toronto,
-  wrought in this artist's usual careful and finished style; and a bronze bust of <title>‘Stonewall
+   Wood</name>'s <title>“Her Majesty the Queen’</title> in marble, executed for the Parliament- house of Toronto,
+  wrought in this artist's usual careful and finished style; and a bronze bust of <title resp='J. S. Foley'>‘Stonewall
    Jackson,’</title> by the late J. S. Foley, R.A., “Presented by Friends in Great Britain to
   Virginia.” We had hoped to see more work from American artists in the galleries of Burlington
-  House; but, with the exception of Mr. Bradford's <title>‘Panther in the Ice,’</title> and a very
-  spirited study of sea and sky by Mr. W. T. Richards, of Germantown, Pennsylvania, there is not
+  House; but, with the exception of Mr. <name>Bradford</name>'s <title>‘Panther in the Ice,’</title> and a very
+  spirited study of sea and sky by Mr. <name>W. T. Richards</name>, of Germantown, Pennsylvania, there is not
   another contribution from our American studios.</p>
  <signed> Chas. E. Pascoe.</signed>
 </div>

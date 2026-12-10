@@ -12,7 +12,16 @@
    
    <xsl:for-each select="//t:div/t:p/t:title">
     <xsl:variable name="year" select='ancestor::t:div[1]/@n'/>
-    <xsl:variable name="name" select="normalize-space(preceding-sibling::t:name[1])"/>
+    <xsl:variable name="name" >
+     <xsl:choose>
+      <xsl:when test="@resp">
+       <xsl:value-of select='@resp'/>
+      </xsl:when>
+      <xsl:otherwise>
+       <xsl:value-of select="normalize-space(preceding-sibling::t:name[1])"/>
+      </xsl:otherwise>
+     </xsl:choose>
+    </xsl:variable>
     <work year="{$year}">
      <painter><xsl:value-of select="$name"/></painter>
      <title><xsl:value-of select="replace(normalize-space(.),'[`‘’,]','')"/></title>
