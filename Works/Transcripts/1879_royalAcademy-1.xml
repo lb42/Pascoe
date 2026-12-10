@@ -2,7 +2,7 @@
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_basic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_basic.rng" type="application/xml"
 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<div xmlns="http://www.tei-c.org/ns/1.0">
+<div xmlns="http://www.tei-c.org/ns/1.0" n='1879'>
  <pb n="219"/>
  <head>The Royal Academy. I. </head>
    <p>THIS year’s exhibition of the Royal Academy is, in
@@ -37,8 +37,8 @@ and, although there is no work in it of (what may be called) superlative excelle
 In a journal dedicated to the recording of what is noteworthy in
 the growth and development of American art, it seems only fitting
 that, in this notice of the Royal Academy Exhibition, a first place
-should be reserved for mention of American artists who contribute examples to it. Prominent among them, as usual, is Mr. G.
-H. Boughton. <note place="foot">
+should be reserved for mention of American artists who contribute examples to it. Prominent among them, as usual, is Mr. <name>G.
+H. Boughton.</name> <note place="foot">
  * It seems to us a mistake to continue classifying Mr. Boughton as an American
  artist, So long as he resided here, and painted under the inspiration of American
  methods, it was permissible to think of him in this light ; but as he was born in Eng
@@ -47,11 +47,11 @@ H. Boughton. <note place="foot">
  him as one of us.—Editor Art Yournal.</note> We have so frequently discussed the merits of
 this artist in our annual article on the works exhibited at Burlington House, that we find some difficulty in saying anything fresh
 and interesting concerning his pictures now. He contributes this
-year two examples: ‘A Resting-Place,’ and ‘ Priscilla’ (from Longfellow's “ Miles Standish"), each marked by the characteristic
+year two examples: <title ref="https://www.medici.co.uk/p/34871/A-Resting-Place---G-Boughton-Print">‘A Resting-Place,’</title> and <title ref="https://artuk.org/discover/artworks/priscilla-188102">‘ Priscilla’</title> (from Longfellow's “ Miles Standish"), each marked by the characteristic
 softness of tone and admirable drawing to be noticed in all Mr.
 Boughton’s work.
 <quote><l>
-“Tis a sad eye that sees not
+“Tis a sad eye that sees not</l><l>
 Its golden apple somewhere "—</l></quote>
 is the idea embodied in the picture. We have a group of weary
 tramps resting at a rudely-built resting-place of loose-lying stones,
@@ -60,7 +60,7 @@ a pleasant sanctuary from the sun, shielding beneath its branches
 on one side a sorrowful wife, her elder sister, a baby, and two little
 girls; on the other, a sullen-looking individual of the Bill Sykes
 order, who is feeding a couple of villainous bull-dogs, mother and
-pup. The younger children are happy enough. ‘They have plucked
+pup. The younger children are happy enough. They have plucked
 wild flowers by the way, and the youngest has been fortunate
 enough to espy a windfall in the shape of a rosy apple. There is
 much pathos in the story that Mr. Boughton tells. We take one
@@ -71,7 +71,7 @@ low as to be tramping along roads in company of unworthy, hang-
 dog ne’er-do-wells, His females belong to a higher order of man,
 and we submissively direct his attention to the fact, in the hope
 <pb n="220"/>
-that he may find better husbands for them than among the denizens of Whitechapel. The same artist's ‘Priscilla’ is a leaf from
+ that he may find better husbands for them than among the denizens of Whitechapel. The same artist's <title ref="https://w.wiki/3Gu4f">‘Priscilla’</title> is a leaf from
 the story of the Puritan captain of American pre-colonial times.
 A comely maiden, clad in sober brown, with hooded tippet of buff
 and black, is picking her way through the deep snow to a hospitable farmstead within view. 
@@ -82,10 +82,10 @@ on a winter’s day in the neighbourhood of Cohasset, Massachusetts. Priscilla�
 once enlists the sympathies of the spectator.
 </p><p>
 In Gallery No, 1 is a landscape of great merit by an American
-artist, Mr. Ernest Parton, who has been fortunate enough to secure for his picture a share of the grant from the Chantrey fund.
+artist, Mr. <name>Ernest Parton</name>, who has been fortunate enough to secure for his picture a share of the grant from the Chantrey fund.
 In other words, it has been purchased by the President and Council; and American artists can now boast that they are represented
 in the schools of the English Royal Academy. Mr. Parton entitles
-his landscape ‘The Waning of the Year;’ a thinly-planted birch-wood, shedding its sparse autumnal foliage on the banks of a still
+his landscape <title ref="https://www.tate.org.uk/art/artworks/parton-the-waning-of-the-year-n01628">‘The Waning of the Year;’</title> a thinly-planted birch-wood, shedding its sparse autumnal foliage on the banks of a still
 stream, across which are seen gently sloping fields. Naturally we
 have seen just such a piece of landscape time and time again
 —golden and crimson-tinted leaves, wide-spreading trees, a still
@@ -93,9 +93,9 @@ pool, green fields, blue sky with fleecy clouds. The subject is
 common enough; its treatment is what we have to consider, and
 we have no hesitation in according to this work of Mr. Parton a
 foremost place among the pictures of the year. The same artist,
-besides this one, contributes two more examples—‘ Mid-day,’ and
-The Village Pond,’ both landscapes of considerable merit. The
-name of F. D, Millet is not unknown in America. We should be
+besides this one, contributes two more examples—<title>‘ Mid-day,’</title> and
+ <title ref="https://bridgemanondemand.com/featured/the-village-pond-1879-ernest-parton.html">The Village Pond,’</title> both landscapes of considerable merit. The
+name of<name> F. D, Millet</name> is not unknown in America. We should be
 sorry to learn that he is less known among his own countrymen
 than in Europe. It is rare to find a man so young possessed of
 talents so manifold, and imbued at the same time with a modesty
@@ -106,44 +106,43 @@ War, gave him the opportunity of recording his Eastern experiences
 with the pen, and, being an artist, he illustrated them as well with
 the pencil. Some of his sketches found their way into the London
 <hi>Graphic.</hi> To the present exhibition of the Royal Academy he
-contributes an interesting and life-like portrait of ‘A Bashi-Bazouk,’
+ contributes an interesting and life-like portrait of <title ref="https://fdmillet.org/gallery-page/bashi-bazouk/">‘A Bashi-Bazouk,’</title>
 a Turk of the first water, in yellow-sleeved jacket, scarlet over-
 garment, and many-coloured turban, testing the edge of a yataghan.
 The capacious crimson scarf which binds his waist serves the purpose of a veritable magazine for warlike implements—daggers,
 pistols, and swords. There is a good deal of character exhibited
 in the portrait, and much skilful arrangement of colour. Mr.
-Millet’s second contribution, which he entitles * Philosophy in Summer,’ is a pleasing little picture of a young lady in lavender-coloured
+Millet’s second contribution, which he entitles <title>* Philosophy in Summer,’</title> is a pleasing little picture of a young lady in lavender-coloured
 dress, with jet-black hair, reclining in a hammock slung to the
 beams of a somewhat dilapidated, albeit rural-looking arbour.
 The lady (whose face, by-the-way, bears much resemblance to
-that of the artist’s lately-wedded wife) is a charming exemplification of serene contentment. Mr. W. J. Hennessy sends two pic-
-tures—‘ The Aftermath,’ and ‘A Sunbeam ;’ the first a landscape,
+that of the artist’s lately-wedded wife) is a charming exemplification of serene contentment. Mr. <name>W. J. Hennessy</name> sends two pictures—<title>‘ The Aftermath,’</title> and <title>‘A Sunbeam ;’</title> the first a landscape,
 the second the figure of a child, a portrait. Doubtless Mr. Hennessy is a skilful master of the difficult art of dealing pictorially
-with atmospheric effects. In ‘The Aftermath’ we have that dull,
+with atmospheric effects. In <title>‘The Aftermath’</title> we have that dull,
 misty heat peculiar to an intensely hot August day, very dexterously indicated. In the immediate foreground is a strip of golden
 barley, with knots of scarlet poppies, and a reaper with his sickle.
 A sandy shore, upon which the sea just ripples, sweeps around
 from left to right, and forms the landscape proper. Away in the
 distance, beset with a hazy light, are fishing boats becalmed.
 There is some excellent workmanship noticeable in this picture,
-as indeed there is in ‘ A Sunbeam '—a child contemplating a string
+as indeed there is in <title>‘ A Sunbeam ’</title>—a child contemplating a string
 of amber beads upon which plays a fitful ray of sunlight. Mr.
-Mark Fisher (to our thinking one of the very best landscape-
-painters in England to-day) is well represented in ‘ Weaned Calves *
-and ‘Spring Labour.’ Mr. G. P. A, Healy sends a characteristic
+<name>Mark Fisher</name> (to our thinking one of the very best landscape-
+painters in England to-day) is well represented in <title ref="https://artuk.org/discover/artworks/weaned-calves-106946">‘ Weaned Calves *</title>
+and <title>‘Spring Labour.’</title> Mr. <name>G. P. A.  Healy</name> sends a characteristic
 portrait of Lord Lyons, English ambassador at Paris; and Mr.
-Chester Loomis a large canvas—an amusing representation of «A
-Justice in 1500,’ a diminutive nobleman, of some seven years of
+<name>Chester Loomis</name> a large canvas—an amusing representation of <title ref="https://www.nyeandcompany.com/auction-lot/oil-on-canvas-14th-c.-justice-chester-loomis_04f42e1ae8">«A
+Justice in 1500,’</title> a diminutive nobleman, of some seven years of
 age, arrayed in dress of white and crimson satin, seated on a throne
 of amber and blue, dispensing justice to a culprit bound and on
-his knees before him. Mr. F. A. Bridgman is conspicuously to
-the fore with a very large picture, ‘A Royal Pastime in Nineveh:
+his knees before him. Mr. <name>F. A. Bridgman</name> is conspicuously to
+the fore with a very large picture, <title ref="https://www.artrenewal.org/artworks/frederick-arthur-bridgman/the-diversion-of-an-assyrian-king/31290">‘A Royal Pastime in Nineveh:’</title>
 We are not sure whether this had not been exhibited before, in
-Paris. In London it will certainly attract attention. Mr. Gilbert
-Munger contributes three landscapes: ‘Loch Coruisk,’ a characteristic view of the sombre and lonely lake of this name in the Isle
-of Skye; ‘Loch Maree,’ another piece of Scottish scenery, set about
-with bold grey rocks and purple heather ; and a view of the ‘Great
-Salt Lake’ and ‘Wahsatch Mountains,’ doubtless familiar enough
+Paris. In London it will certainly attract attention. Mr.<name> Gilbert
+Munger</name> contributes three landscapes: <title>‘Loch Coruisk,’</title> a characteristic view of the sombre and lonely lake of this name in the Isle
+of Skye; <title>‘Loch Maree,’</title> another piece of Scottish scenery, set about
+with bold grey rocks and purple heather ; and a view of the <title>‘Great
+Salt Lake’</title> and <title>‘Wahsatch Mountains,’</title> doubtless familiar enough
 to most American travellers. Having thus briefly stated the respective claims upon our notice of American artists, among whom
 most assuredly should be included Messrs. C. C. Coleman, Eugene
 Benson, W. T. Richards, and Miss L. V. Blandy, contributors to
@@ -160,9 +159,9 @@ a picture here and there, and to pass on.
 Entering the first room, besides Mr. Parton's landscape already
 mentioned, we have at least half a dozen pictures of superior
 merit, and thrice as many more of average excellence. Mrs.
-Elizabeth Butler (née Thompson) this year, as in previous years, selects 
+<name>Elizabeth Butler</name> (née Thompson) this year, as in previous years, selects 
 military subjects, and as heretofore deals with them in thoroughly masterly fashion. Her first picture (in this gallery) is
-entitled ‘’Listed for the Connaught Rangers,’ which we may as
+entitled <title>’Listed for the Connaught Rangers,’</title> which we may as
 well remark for the benefit of the uninitiated stands as the second
 title of her Majesty's Eighty-eighth Regiment of Infantry. We
 have a road skirting a bog, probably in westernmost Ireland, and
@@ -176,12 +175,12 @@ with admirable effect, Rolling clouds of bluish mist are sweeping
 down from the hills, and threatening inhospitable darkness before
 barracks are reached. But there is dare-devil fun in each fresh-
 coloured face of the Irish lads, and we may opine that, besides
-being «“ the boys who fear no noise when the battle’s thunder roars,”
+being " the boys who fear no noise when the battle’s thunder roars,”
 they are in fit condition to turn night into day or day into night
 just as occasion may suggest. Mrs. Butler contributes a second
 work, a very powerful composition, in which she depicts the return
 of Dr. Brydon to Jellalabad after the first disastrous Anglo-Afghanistan campaign of 1842. The title of this deeply pathetic picture
-is ‘The Remnants of an Army,’ and its interest is concentrated on
+is <title>‘The Remnants of an Army,’</title> and its interest is concentrated on
 the figure of a man on horseback. We may as well give the
 deeply affecting story, which Mrs. Butler has sought to illustrate,
 in the words of Mr. Justin McCarthy : <note place="foot">
@@ -191,27 +190,26 @@ out of a moving host which had numbered in all some sixteen
 thousand when it set out on its march. The curious eye will
 search through history or fiction in vain for any picture more thrilling with the suggestion of an awful catastrophe than that of this
 solitary survivor, faint and reeling on his jaded horse, as he appeared under the walls of Jallalabad to bear the tidings of our
-‘Thermopylae of pain and shame.” The surroundings of the fore-ground are purposely subordinated so as not to detract from the
+<title>‘Thermopylae of pain and shame.’</title> The surroundings of the fore-ground are purposely subordinated so as not to detract from the
 dramatic importance of the wasted, fainting, worn-out officer on
 the horse. In the background are indicated the walls of the fortress of Jellalabad, with the British flag flying, and a portion of
 the garrison coming out to welcome the fugitive. All around
 stretches an immense landscape, Oriental in its every touch, and
-painted with consummate vigour and effectiveness. Another military subject in Gallery 1. is very effectively treated by Seymour
-Lucas, who depicts an episode of ‘ The Gordon Riots '—a platoon
+painted with consummate vigour and effectiveness. Another military subject in Gallery 1. is very effectively treated by <name>Seymour
+Lucas</name>, who depicts an episode of <title>‘ The Gordon Riots ’</title>—a platoon
 of the Guards in the picturesque uniform of the Georges clearing
 a London street of the fanatical mob. There is some first-rate
 <pb n="221"/>
 work exhibited in this picture, and no little pains have been taken
-to bring out points of individual character. «A Water Frolic,’ by
-Hamilton Macallum—boys sporting in the cool waters of a summer sea; and ‘Summer Breezes,’ by P. H. Calderon, R.A.—a
+to bring out points of individual character. <title>`A Water Frolic,’</title> by
+<name> Hamilton Macallum</name>—boys sporting in the cool waters of a summer sea; and <title ref="https://auctions.leski.com.au/lot-details/index/catalog/596/lot/194310/HARRY-PHILIP-HERMOGENES-CALDERON-1833-1888-Summer-Breeze-monochrome-en-grisaille-watercolour-gallery-label-verso-with-hand-writt?url=/auctions/catalog/id/596?page%3D13%26sale-reg%3D596%26view%3Dlist">‘Summer Breezes,’</title> by <name>P. H. Calderon</name>, R.A.—a
 buxom peasant-lass bearing a shallow basket of violets blown before 
 a stiff breeze on the sea-shore, whereon beat long-rolling, sun-lit breakers tipped with foam—are pictures likely to arrest passing
-attention. Mr. Vicat Cole’s autumnal landscape—‘ Leaves are but
-wings on which the summer flies,’ in the same room, is simply delicious ; as pure a piece of English landscape, and as truthful in
+attention. Mr. <name>Vicat Cole</name>’s autumnal landscape—<title ref="https://www.facebook.com/groups/1685437168378893/posts/4568990256690222/">‘ Leaves are but
+wings on which the summer flies,’</title> in the same room, is simply delicious ; as pure a piece of English landscape, and as truthful in
 regard to light, shadow, form, drawing, and colour, as if it had
-been pencilled by Nature’s own hand. Mr. Fildes, A., contributes
-a large canvas (above eight feet), which in all respects is the principal picture of Gallery 1. He entitles it “ The Return of the Peni-
-tent," and it is understood that Mr. Fildes has devoted a considerable 
+been pencilled by Nature’s own hand. Mr. <name>Fildes</name>, A., contributes
+a large canvas (above eight feet), which in all respects is the principal picture of Gallery 1. He entitles it <title ref="https://en.wikipedia.org/wiki/The_Penitent%27s_Return">`The Return of the Penitent,"</title> and it is understood that Mr. Fildes has devoted a considerable 
 part of the labour of two years to completing and perfecting the expression of his idea. Viewed from this standpoint only,
 the picture is calculated to provoke disappointment; considered as
 a work of art solely, it marks a very decided advance upon any
@@ -233,9 +231,9 @@ simple, but it is well told by Mr. Fildes. Its moral is evident upon
 every face presented on the canvas.
 </p>
  <p>Turning from Mr. Fildes’s pathetic picture to search for one less
-provocative of sorrowful emotion, we find relief in the ‘Alice in
-Wonderland’ of G. D. Leslie, R.A., scarcely so attractive as the
-same artist's ‘School revisited’ and ‘Home, Sweet Home,’ but
+  provocative of sorrowful emotion, we find relief in the <title ref="https://www.researchgate.net/figure/Alice-in-Wonderland-Oil-painting-by-George-Dunlop-Leslie-c1879-Royal-Pavilion_fig2_346143920">‘Alice in
+Wonderland’</title> of <name>G. D. Leslie</name>, R.A., scarcely so attractive as the
+same artist's <title>‘School revisited’</title> and <title>‘Home, Sweet Home,’</title> but
 full of the same conscientious work which distinguished those 
 examples. A young girl in light-brown morning-dress reclining upon
 an old-fashioned stiff-backed sofa of a light blue-and-white chintz,
@@ -243,30 +241,30 @@ is reading Lewis Carroll's story to a child who is lolling on her
 lap. The picture is chiefly remarkable for the marvellous finish
 of the blue-and-white striped pattern of the sofa-covering. Mr.
 Leslie has a second picture in another room, which he entitles
-«Naughty Kitty!’ one of those perfectly pure little domestic idylls
+  <title ref="https://artresearch.net/resource/pmc/work/428920">`Naughty Kitty!’ </title>one of those perfectly pure little domestic idylls
 the delightfulness of which needs no help of story. A young lady
 in dainty white muslin, seated in an old-fashioned chair beside the
 stone balustrade of a garden-terrace, is watching a younger sister
 in dress of bluish-green and scarlet playing with a Persian kitten.
 On the other side of the rail is lovely greensward hemmed in
-with trees. Mr. G. A. Story, A., has an effective picture in Gallery 1. 
-Two little sisters, ‘Orphans,’ in deepest mourning, have
+with trees. Mr. <name>G. A. Story</name>, A., has an effective picture in Gallery 1. 
+Two little sisters, <title ref="https://www.christies.com/en/lot/lot-4051949">‘Orphans,’</title> in deepest mourning, have
 been brought to a sanctuary of charity—a school whose uniform is
 often seen in English towns, dark-serge dress, aprons of spotless
 white, and high caps of muslin. Seated at a table in the school-room which the children have entered are sundry charming little
 orphan scholars, who eye the new-comers with scrutinising glances,
-not unmingled, be it noticed, with sisterly sympathy. ‘The Old
-Stone-Breaker’ of H. T. Wells, R.A., in the same room, is entitled to notice.
+not unmingled, be it noticed, with sisterly sympathy. <title ref="https://en.wikipedia.org/wiki/The_Stonebreaker">‘The Old
+Stone-Breaker’</title> of <name>H. T. Wells</name>, R.A., in the same room, is entitled to notice.
 </p><p>
-In Gallery 2 Mr. Long’s large and highly-finished picture,
-‘Esther,’ first demands consideration. The dark-eyed, voluptuous
+In Gallery 2 Mr. <name>Long</name>’s large and highly-finished picture,
+ <title ref="https://en.wikipedia.org/wiki/Queen_Esther_(painting)">‘Esther,’</title> first demands consideration. The dark-eyed, voluptuous
 Eastern queen sits in the outer court of the king’s palace tended by
 her two tirewomen, one of whom stoops down to take jewels from a
 casket while the other prepares to throw over the cream-coloured
 robes of her mistress a finely-wrought, semi-transparent veil of
 lace. The queen is seated on a bench of ebony and ivory, which
 admirably contrasts with the red, green, white, and black marbles
-of ‘the fore-court. Opal adornments and a circlet of glittering
+of the fore-court. Opal adornments and a circlet of glittering
 jewels set off the beautiful head and bust of the olive-hued Jewish
 maiden, Arrayed in her own exquisite charms, and embellished
 with gems and robes of surpassing beauty—" And so I will go in
@@ -275,9 +273,9 @@ and if I perish, I perish.” The main interest of the picture is
 centred in the principal figure—one scarcely regards her attendants ;
 and the artist has been able to convey into the face of the young
 Jewess such an expression of proud and pathetic daring as at once
-tells the story and stamps itasa success. A companion to this work,
+tells the story and stamps it as a success. A companion to this work,
 which ought, by-the-way, to have been hung with it, is to be found
-in the Lecture-Room, in the same artist's ‘ Vashti,’ the first and
+in the Lecture-Room, in the same artist's <title ref="https://en.wikipedia.org/wiki/Vashti_(painting)">‘ Vashti,’</title> the first and
 soon-discarded wife of Ahasuerus, who obstinately refuses to put on
 the crown-royal and come into the presence of her lord the king
 “to show the people and the princes her beauty.” The story here,
@@ -286,9 +284,8 @@ who condole with Vashti, and the wondering look of the chamberlains
 who go out amazed, and auguring the worst from. her refusal
 “to come at the king’s commandment.” Another picture of grave
 and dignified character wrought with scholarly completeness is to
-be found in the gallery adjoining. E. Armitage, R.A., is the
-artist, and he has selected for his subject the pathetic narrative re-
-lated in St. John’s Gospel of ‘The Woman taken in Adultery.”
+be found in the gallery adjoining. <name>E. Armitage</name>, R.A., is the
+artist, and he has selected for his subject the pathetic narrative related in St. John’s Gospel of <title ref="https://artuk.org/discover/artworks/the-woman-taken-in-adultery-92146">‘The Woman taken in Adultery.’</title>
 Nine persons out of ten are dissatisfied with any modern rendering
 of the Saviour, and Mr. Armitage’s attempt will probably provoke
 the same spirit of discontentment. The artist has been able, 
@@ -299,22 +296,21 @@ of the ground, as though he heard them not,” the accusers of the
 woman being grouped around. The Pharisees stand or crouch
 about, intently watching the Master as if to catch him in his
 words ; and in the centre is the woman, her face just bared by one
-of the officious and pitiless lookers-on. ‘The Stray Lamb,’ by
-Richard Ansdell, R.A., a fine piece of Highland landscape with
-sheep; and Keeley Halswell's ‘ Waiting for the Blessing of Pius
-IX. at St. John Lateran, Rome, 1869," a brilliantly-painted group of
-Italian peasantry beneath a blazing sun; Peter Macnab’s ‘ Reap-
-ers;" C. E. Perugini’s ‘Fresh Lavender;’ and E, F, Brewtnall’s
-charmingly-painted idyll, illustrative of the wooing of ‘ The 
-Bailif's Daughter of Islington'—are each and all works of conspicuous merit in Gallery 2.
+of the officious and pitiless lookers-on. <title>‘The Stray Lamb,’</title> by
+Richard <name>Ansdell</name>, R.A., a fine piece of Highland landscape with
+sheep; and <name>Keeley Halswell</name>'s <title>‘ Waiting for the Blessing of Pius
+IX. at St. John Lateran, Rome, 1869,’</title> a brilliantly-painted group of
+Italian peasantry beneath a blazing sun; <name>Peter Macnab</name>’s <title>‘ Reapers;’</title> <name>C. E. Perugini</name>’s <title>‘Fresh Lavender;’</title> and <name>E. F. Brewtnall</name>’s
+charmingly-painted idyll, illustrative of the wooing of <title>‘ The 
+Bailiff's Daughter of Islington’</title>—are each and all works of conspicuous merit in Gallery 2.
 </p><p>
-Nor should omission be made of Mr. Andrew C, Gow's 
-‘A Musical Story by Chopin,’ an interesting and effective picture, showing us the pale little boy-musician at the piano, his companions
+Nor should omission be made of Mr. <name>Andrew C. Gow</name>'s 
+<title>‘A Musical Story by Chopin,’</title> an interesting and effective picture, showing us the pale little boy-musician at the piano, his companions
 crowding around him, and the master behind these groups listening eagerly, though he pretends to be otherwise engaged with a
 book. The effective handling of the tints of sage-green and
 brown in the dresses of the men, and indeed the careful painting
-throughout, are especially noticeable in this picture. Miss Jessie
-Macgregor’s ‘May Morning’ is delightful. The composition is
+throughout, are especially noticeable in this picture. Miss <name>Jessie
+Macgregor</name>’s <title>‘May Morning’</title> is delightful. The composition is
 crowded with figures which have been disposed with much grace,
 and at the same time with much freshness of effect ; and the complex design has been wrought out in a scheme of delicate colour
 that is finely suggestive of the beauty of the season represented.
@@ -322,22 +318,22 @@ A bevy of fair maidens in white are electing the Queen of the May,
 Charmingly-painted branches of fragrant hawthorn are dispersed
 about with garlands of wild flowers. Pretty little barelegged
 children join in the merriment which is made musical by the efforts
-of the one fiddler of the village. Mr. Morgan's ‘ Mid-day Rest ‘—
+of the one fiddler of the village. Mr. <name>Morgan</name>'s <title>‘ Mid-day Rest ’</title>—
 haymakers at their primitive mid-day meal in a field of fresh-cut
-hay—and Mr. Sant’s ‘ Adversity’ will secure prominent places
+hay—and Mr. <name>Sant</name>’s <title>‘ Adversity’</title> will secure prominent places
 among the pictures of the year. Last, not least, we have to notice
-the landscape of Mr. John Everett Millais, R.A., and Mr. Alma-Tadema’s ‘A Hearty Welcome.’ Neither of these works, hung in
+the landscape of Mr. <name>John Everett Millais</name>, R.A., and Mr. <name>Alma-Tadema</name>’s <title>‘A Hearty Welcome.’</title> Neither of these works, hung in
 Gallery 2, is of special importance considering the fame of the
-painters. “Mr. Tadema’s is smaller than usual, and is chiefly
+painters. Mr. Tadema’s is smaller than usual, and is chiefly
 remarkable for the brilliant arrangement of the reds crowded into
-it. ‘The manipulative skill of the painting is, as may be supposed,
+it. The manipulative skill of the painting is, as may be supposed,
 something more than excellent, the subject itself is less attractive.
-‘A Roman matron in the garden of a Pompeian villa is according
+A Roman matron in the garden of a Pompeian villa is according
 hearty welcome to a little girl in a brown-grey blouse and sandals.
 To their left is a bed of tall, lustrous poppies, deep crimson and
-scarlet, standing out against square-cut pillars of brick-red. ‘This
+scarlet, standing out against square-cut pillars of brick-red. This
 picture was, we believe, exhibited last year in Paris, Before passing on we may as well note Mr. Alma-Tadema’s other 
-contributions of the year, the principal of which, ‘Down to the River,’
+contributions of the year, the principal of which, <title>‘Down to the River,’</title>
 <pb n="222"/>
 hangs in Gallery 3. Like some of the painter's best pictures,
 this is a piece cut out of Nature without any conventionality of
@@ -352,9 +348,9 @@ fine in execution is the arm of one of the boatmen as he makes a
 gesture towards the river. As a piece of painting this picture is
 marvellous, having all the wonderful colour of Mr. 
 Alma-Tadema's smaller works and the captivating mystery of <hi>technigue.</hi>
-“Pomona Festival’ and ‘In the Time of Constantine’ are the
+“Pomona Festival’ and <title>‘In the Time of Constantine’</title> are the
 titles of Mr. Alma-Tadema’s other contributions, which 
-unfortunately we have not space to notice at length. The quotation appended to the number in the catalogue of Mr. Millais’s landscape—
+unfortunately we have not space to notice at length. The quotation appended to the number in the catalogue of Mr. <name>Millais</name>’s landscape—
 
 <quote><l>“The tower of strength which stood</l><l>
 Four-square to all the winds that blew,”</l></quote>
@@ -367,8 +363,8 @@ of the inland lake into angry waves, which toss upon their crests a
 boat rowed by a woman. It has been said of this picture that its
 most conspicuous features are sweetness, tenderness, and repose,
 all of which qualities are to our mind conspicuously absent from
-the canvas. It is far from being equal in our judgment to ‘ Over
-the Hills and far away,’ and other of the same artist's landscapes
+the canvas. It is far from being equal in our judgment to <title>‘ Over
+the Hills and far away,’</title> and other of the same artist's landscapes
 we could mention ; and we can only wonder at the interest it 
 creates, chiefly, be it said, among those who are Millais-worshippers,
 and who can see no fault in anything he undertakes, In the
@@ -389,7 +385,7 @@ presents— " The greatest of living Englishmen!" Thankful we are
 that we have a painter among us who can reproduce his characteristics in such masterly fashion.
 </p><p>
 The place of honour in Gallery 3 is given to a large historical
-work by Mr. John Pettie, R.A., ‘The Death-Warrant,’ which demands much more extended consideration than we can possibly
+work by Mr. <name>John Pettie</name>, R.A., <title>‘The Death-Warrant,’</title> which demands much more extended consideration than we can possibly
 afford to it. A young prince, presumably Edward VI.—so at
 least will say nine-tenths of the people who look at the picture—in
 ermine robes of state, is seated in a chair upon a dais at the head
@@ -406,21 +402,21 @@ contrasts powerfully with the unbending, unflinching looks of his advisers. The 
 details of it—the intricate figuring of the rich crimson damask curtain about the throne, the collars and jewels worn by the ministers,
 the very pen which is held forward for the king’s acceptance—show
 the thoroughness with which this work has been attempted and
-achieved. Sir F. Leighton’s ‘Elijah in the Wilderness,’ in the
+achieved. Sir <name>F. Leighton</name>’s <title>‘Elijah in the Wilderness,’</title> in the
 same gallery, was seen by thousands in Paris last year. The
 painting is of immense dimensions, and represents the interview
 between the Angel and the Prophet, when the latter, fleeing from
 the wrath of Jezebel, sat down in the wilderness under the juniper
 tree; and, utterly worn out by hunger, thirst, fatigue, and the persecution of his enemies, prayed that he may die.
 </p><p>
-The President of the Royal Academy has contributed the full
-number of examples allowed to Academicians. A portrait, ‘ The
-Countess Brownlow,’ will probably take rank next after the work
-just named; ‘ Amarilla,’ ‘Neruccia,’ and ‘Biondina,’ studies of
+The <name>President of the Royal Academy</name> has contributed the full
+number of examples allowed to Academicians. A portrait, <title>‘ The
+Countess Brownlow,’</title> will probably take rank next after the work
+just named; <title>‘ Amarilla,’</title> <title>‘Neruccia,’</title> and <title>‘Biondina,’</title> studies of
 Italian girls, replete with that voluptuous beauty and exquisite
-delicacy of tone and finish which generally distinguish Sir F.
-Leighton's work, are other important examples from his studio.
-‘The Poacher’s Widow,’ by Briton Riviere, A., is a large picture
+delicacy of tone and finish which generally distinguish Sir <name>F.
+Leighton</name>'s work, are other important examples from his studio.
+<title>‘The Poacher’s Widow,’</title> by<name> Briton Riviere</name>, A., is a large picture
 which serves to display this artist's acknowledged skill in the department of animal-painting, and no more. A girl in black is
 seated on a sloping bank close to a copse, out of which swarm
 pheasants, rabbits, and hares innumerable. The moon, at the
@@ -428,10 +424,10 @@ quarter, is just up, and the game is making merry among sheaves
 of the farmer's corn. The heroine of Mr. Briton Riviere’s picture
 is that same heroine of Charles Kingsley’s ballad, who
 <quote><l>
-‘Thought of the dark plantation,</l><l>
+Thought of the dark plantation,</l><l>
 And the hares, and her husband's blood,</l><l>
 And the voice of her indignation</l><l>
-‘Rose up to the throne of God.”</l></quote>
+Rose up to the throne of God.”</l></quote>
 But Mr. Riviere does absolutely nothing towards illustrating the
 widow's grief, beyond placing her in an uncomfortable position,
 with her elbows resting on her knees, and her face hidden in her

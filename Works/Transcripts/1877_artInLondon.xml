@@ -2,7 +2,7 @@
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_basic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_basic.rng" type="application/xml"
 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<div xmlns="http://www.tei-c.org/ns/1.0">
+<div xmlns="http://www.tei-c.org/ns/1.0" n='1877'>
  <div> <pb n="93"/><head>Art in London.</head><head>The New Grosvenor Gallery</head>
 <p>THE expectations, not to say hopes and desires, of
 the English Art-world, as far as its interest in the
@@ -173,7 +173,7 @@ public attention.
   <signed>CHARLES E. PASCOE</signed>
  </div>
  
- <div><pb n='156'/><head>Art in London</head>
+ <div  n='1877'><pb n='156'/><head>Art in London</head>
   <p>THE South Kensington Museum, which we hold to 
 be at once the most delightful and precious treasury of everything pertaining to the growth of
 English Art and Art-education, has recently received a valuable addition to its treasures in a
@@ -365,7 +365,7 @@ Artists.
 CHARLES E. PASCOE.
 </signed>
  </div>
-<div>
+ <div  n='1877'>
   <pb n="252"/>  <p>It may be accepted as an indication of the steady
 growth of a more refined taste in Art in England, that the managing committee of the Dudley
 Gallery should feel justified in opening an exhibition of Works of Art in Black and White to the
