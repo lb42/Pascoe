@@ -24,7 +24,7 @@
     </xsl:variable>
     <work year="{$year}">
      <painter><xsl:value-of select="$name"/></painter>
-     <title><xsl:value-of select="replace(normalize-space(.),'[`‘’,]','')"/></title>
+     <title><xsl:value-of select="replace(normalize-space(.),'[`‘’“,]','')"/></title>
      <url><xsl:value-of select="@ref"/></url>
     </work><xsl:text>
 </xsl:text>
